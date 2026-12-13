@@ -89,3 +89,11 @@ Proiect făcut la **ZebraHack 4.0** (Facultatea de Automatică și Calculatoare,
 - Darius Andrei Galben
 
 Prezentarea proiectului: [Forestra_Prezentare_ZebraHack.pptx](./Forestra_Prezentare_ZebraHack.pptx)
+
+## Licență
+
+Codul e publicat sub licența [PolyForm Noncommercial 1.0.0](./LICENSE). Îl poți citi, studia, modifica și folosi pentru proiecte personale, educaționale sau de cercetare, cu condiția să păstrezi numele autorilor. **Nu ai voie să-l folosești în scop comercial**, adică să-l vinzi, să-l incluzi într-un produs plătit sau să câștigi bani din el, fără acordul scris al autorilor.
+
+Datele, hărțile de bază, imaginile din satelit și fotografia de pe prima pagină aparțin surselor lor și au propriile condiții de folosire.
+
+Copyright © 2026 Cujbă Alexandru, Gugoașă Marius, Darius Andrei Galben
