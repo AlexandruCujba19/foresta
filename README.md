@@ -10,13 +10,35 @@
 
 ## Ce face
 
-| | |
-|---|---|
-| ![Harta tăierilor](./assets/readme/harta.jpg) | **Hartă interactivă.** 25.573 de tăieri cu contur exact, colorate după zona în care cad: roșu dacă ating o zonă unde tăierea nu e permisă, galben dacă sunt într-o zonă protejată cu condiții, gri dacă sunt în afara zonelor protejate. Fiecare tăiere are o fișă cu volumul, speciile, felul tăierii și zonele protejate pe care le atinge. Se poate filtra după specie, volum și fel de tăiere, iar fundalul poate fi hartă sau satelit. |
-| ![Presiunea pe județe](./assets/readme/judete.jpg) | **Presiunea pe județe.** Fiecare județ primește un scor din trei surse: lemnul tăiat în zone protejate, lemnul scos la vânzare din zone protejate și traseele GPS ale camioanelor care trec prin ele. Din județ se coboară la zonele cele mai afectate. |
-| ![Relief 3D](./assets/readme/relief.jpg) | **Relief real în 3D.** Pentru fiecare zonă afectată se construiește un bloc de 12 × 12 km din date reale de altitudine, cu traseele GPS ale camioanelor care trec prin el. |
-| ![Sector 3D](./assets/readme/sector.jpg) | **Sectorul 3D.** O simulare a drumului lemnului: arbori tăiați, camioane colorate și depozite puse în direcția în care merg camioanele reale din zonă. Volumul de lemn e cel real. |
-| ![Statistici](./assets/readme/statistici.jpg) | **Arii protejate, Semnale, Statistici.** Trei pagini care explică datele pe înțeles, cu grafice și tabele: cât lemn se taie în fiecare tip de zonă protejată, ce tăieri merită verificate și cum arată tăierile după specie, lună și proprietar. |
+### Hartă interactivă
+
+25.573 de tăieri cu contur exact, colorate după zona în care cad: roșu dacă ating o zonă unde tăierea nu e permisă, galben dacă sunt într-o zonă protejată cu condiții, gri dacă sunt în afara zonelor protejate. Fiecare tăiere are o fișă cu volumul, speciile, felul tăierii și zonele protejate pe care le atinge. Se poate filtra după specie, volum și fel de tăiere, iar fundalul poate fi hartă sau satelit.
+
+![Harta tăierilor](./assets/readme/harta.jpg)
+
+### Presiunea pe județe
+
+Fiecare județ primește un scor din trei surse: lemnul tăiat în zone protejate, lemnul scos la vânzare din zone protejate și traseele GPS ale camioanelor care trec prin ele. Din județ se coboară la zonele cele mai afectate.
+
+![Presiunea pe județe](./assets/readme/judete.jpg)
+
+### Relief real în 3D
+
+Pentru fiecare zonă afectată se construiește un bloc de 12 × 12 km din date reale de altitudine, cu traseele GPS ale camioanelor care trec prin el.
+
+![Relief 3D](./assets/readme/relief.jpg)
+
+### Sectorul 3D
+
+O simulare a drumului lemnului: arbori tăiați, camioane colorate și depozite puse în direcția în care merg camioanele reale din zonă. Volumul de lemn e cel real.
+
+![Sector 3D](./assets/readme/sector.jpg)
+
+### Arii protejate, Semnale, Statistici
+
+Trei pagini care explică datele pe înțeles, cu grafice și tabele: cât lemn se taie în fiecare tip de zonă protejată, ce tăieri merită verificate și cum arată tăierile după specie, lună și proprietar.
+
+![Statistici](./assets/readme/statistici.jpg)
 
 ## Cifre din date
 
